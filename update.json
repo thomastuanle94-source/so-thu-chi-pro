@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.6.1",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v2.6.1/SoThuChiPro-v2.6.1.apk",
-  "changelog": "• Nâng cấp hệ thống tự báo cập nhật tức thì (vượt bộ nhớ đệm 5 phút của GitHub, tự kiểm tra lại mỗi khi mở/quay lại app, hiện banner thông báo ngay Trang chủ & gửi thông báo Android)\n• Quản lý Mục chính & Mục con Thu/Chi đầy đủ (thêm, đổi tên, thêm bớt mục chính & mục con)\n• Giữ nguyên 100% dữ liệu cũ khi nâng cấp"
+  "versionCode": 20,
+  "versionName": "2.7.0",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v2.7.0/SoThuChiPro-v2.7.apk",
+  "changelog": "• Mục Thẻ tín dụng tự mở sẵn bộ chọn 30 Logo Ngân hàng VN và cho phép ghép Thẻ Vàng / Thẻ Đen kèm huy hiệu Logo Ngân hàng ở góc cực sang\n• Mục Trả góp Tín dụng bổ sung bảng chọn 30 Logo Ngân hàng phát hành thẻ trực tiếp ngay khi thêm khoản trả góp\n• Bao gồm cơ chế tự cập nhật tức thì qua GitHub API & giữ nguyên 100% dữ liệu cũ"
 }
