@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5.1",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v2.5.1/SoThuChiPro-v2.5.1.apk",
-  "changelog": "• Gắn sẵn link tự kiểm tra cập nhật GitHub (thomastuanle94-source/so-thu-chi-pro)\n• Đầy đủ 30 Logo Ngân hàng + 19 Logo Ví điện tử + 12 Hình ví & Thẻ vàng\n• Kiểm soát Thu Chi Hàng Tháng (tick Đã/Chưa thanh toán + Note) & Phân bổ Chi phí Hàng Tháng\n• Giữ nguyên 100% dữ liệu cũ khi nâng cấp"
+  "versionCode": 19,
+  "versionName": "2.6.1",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v2.6.1/SoThuChiPro-v2.6.1.apk",
+  "changelog": "• Nâng cấp hệ thống tự báo cập nhật tức thì (vượt bộ nhớ đệm 5 phút của GitHub, tự kiểm tra lại mỗi khi mở/quay lại app, hiện banner thông báo ngay Trang chủ & gửi thông báo Android)\n• Quản lý Mục chính & Mục con Thu/Chi đầy đủ (thêm, đổi tên, thêm bớt mục chính & mục con)\n• Giữ nguyên 100% dữ liệu cũ khi nâng cấp"
 }
