@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.9.0",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v2.9.0/SoThuChiPro-v2.9.apk",
-  "changelog": "• Bỏ hoàn toàn chế độ rung trong toàn bộ ứng dụng và gỡ quyền rung (VIBRATE)\n• Thêm tính năng Chọn mục nào thống kê / mục nào không cần thống kê (bật/tắt theo từng Mục chính hoặc từng Mục con; các mục bỏ chọn vẫn ghi sổ & giữ đúng số dư ví nhưng không tính vào biểu đồ/báo cáo)\n• Truy cập nhanh ngay ở góc trên Báo cáo (Lọc mục), trong cài đặt Tình hình thu chi (⚙) và trong Tiện ích\n• Giữ nguyên 100% dữ liệu cũ khi nâng cấp"
+  "versionCode": 23,
+  "versionName": "2.9.1",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v2.9.1/SoThuChiPro-v2.9.1.apk",
+  "changelog": "• Khắc phục triệt để lỗi HTTP 404 khi tải cập nhật: tự động chuyển đổi link GitHub và tự động dò đúng file .apk mới nhất trong mục Releases ngay cả khi tag hoặc tên file bị lệch\n• Bao gồm toàn bộ tính năng v2.9.0 (bỏ rung hoàn toàn + chọn mục thống kê / không thống kê)\n• Giữ nguyên 100% dữ liệu cũ khi nâng cấp"
 }
