@@ -1,0 +1,6 @@
+{
+  "versionCode": 17,
+  "versionName": "2.5.1",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v2.5.1/SoThuChiPro-v2.5.1.apk",
+  "changelog": "• Gắn sẵn link tự kiểm tra cập nhật GitHub (thomastuanle94-source/so-thu-chi-pro)\n• Đầy đủ 30 Logo Ngân hàng + 19 Logo Ví điện tử + 12 Hình ví & Thẻ vàng\n• Kiểm soát Thu Chi Hàng Tháng (tick Đã/Chưa thanh toán + Note) & Phân bổ Chi phí Hàng Tháng\n• Giữ nguyên 100% dữ liệu cũ khi nâng cấp"
+}
