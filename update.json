@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.9.1",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v2.9.1/SoThuChiPro-v2.9.1.apk",
-  "changelog": "• Khắc phục triệt để lỗi HTTP 404 khi tải cập nhật: tự động chuyển đổi link GitHub và tự động dò đúng file .apk mới nhất trong mục Releases ngay cả khi tag hoặc tên file bị lệch\n• Bao gồm toàn bộ tính năng v2.9.0 (bỏ rung hoàn toàn + chọn mục thống kê / không thống kê)\n• Giữ nguyên 100% dữ liệu cũ khi nâng cấp"
+  "versionCode": 26,
+  "versionName": "3.1.0",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-thu-chi-pro/releases/download/v3.1.0/SoThuChiPro-v3.1.apk",
+  "changelog": "• Hệ thống Tài khoản Đa người dùng & Đăng nhập Bảo mật hoàn toàn mới:\n  - Tạo nhiều tài khoản độc lập trên cùng thiết bị, tách biệt 100% ví, giao dịch, hạn mức và lịch sử sao lưu của từng người\n  - Mã hóa toàn bộ kho dữ liệu riêng của từng tài khoản bằng PBKDF2 + CTR + HMAC-SHA256 — không ai xem trộm được dữ liệu nếu thiếu mật khẩu\n  - Chống dò mật khẩu (tự tạm khóa 30 giây sau 5 lần nhập sai), hỗ trợ Đăng nhập nhanh bằng Vân tay & tùy chọn Yêu cầu đăng nhập mỗi khi mở app\n  - Tự động cấp Mã khôi phục 16 ký tự (STC-XXXX-XXXX-XXXX) để đặt lại mật khẩu nếu quên mà không mất dữ liệu\n  - Sao lưu & Khôi phục Tài khoản MÃ HÓA (.JSON) gửi qua Gmail/Google Drive an toàn để chuyển sang máy khác\n  - Tự động phát hiện & chuyển toàn bộ dữ liệu cũ của bạn vào tài khoản đầu tiên, giữ nguyên 100% dữ liệu cũ"
 }
